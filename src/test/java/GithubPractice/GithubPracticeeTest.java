@@ -6,6 +6,7 @@ public class GithubPracticeeTest {
 	@Test
 	public void githubpracticeTest() {
 		System.out.println("Hello Github");
+		System.out.println("suhas");
 	}
 
 }
